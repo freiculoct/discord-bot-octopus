@@ -1,0 +1,9 @@
+# Entorno virtual y archivos sensibles
+bot-env/
+.env
+discord.log
+
+# Caché y editor
+__pycache__/
+*.py[cod]
+.vscode/
